@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Kautilya Shukla, B.Tech IT student and aspiring full-stack developer.">
+  <title>Kautilya Shukla | Full-Stack Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.body.classList.add("dark")}catch(e){}</script>
+
+  <header class="site-header">
+    <nav class="nav container" id="main-nav" aria-label="Main navigation">
+      <a href="#about" class="brand">Kautilya<span>.</span></a>
+            <ul class="nav-links" id="nav-links">
+        <li><a href="#about">Introduction</a></li>
+        <li><a href="#projects">Projects &amp; Certifications</a></li>
+        <li><a href="#repos">GitHub Repos</a></li>
+        <li><a href="#contact">Contact &amp; Developer</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">&#127769;</button>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">&#9776;</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 1. INTRODUCTION -->
+    <section id="about" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>Kautilya Shukla</h1>
+          <p class="role">Aspiring Full-Stack Developer</p>
+          <p class="lead">
+            B.Tech Information Technology student at Pranveer Singh Institute of Technology, Kanpur,
+            building real-world web applications with React, Node.js and Firebase. I enjoy turning
+            ideas into clean, responsive and useful products, and I am currently looking for
+            internships and entry-level full-stack developer roles.
+          </p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#projects">View My Work</a>
+            <a class="btn btn-ghost" href="#contact">Get In Touch</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="images/profile.jpg" alt="Portrait of Kautilya Shukla" width="320" height="320">
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" aria-labelledby="about-title">
+      <div class="container two-col">
+        <div>
+          <h2 id="about-title" class="section-title">About Me</h2>
+          <p>
+            I am Information Technology student (2023&ndash;2027) who loves solving
+            problems through code. My work spans responsive front-end interfaces, REST APIs, cloud
+            databases, payment gateways and AI-powered features.
+          </p>
+          <p>
+            Beyond coursework, I serve as the <strong>Secretary of the PSIT Energy Club</strong>, and
+            I previously served as <strong>School Captain</strong>, which shaped my leadership,
+            teamwork and communication skills.
+          </p>
+        </div>
+        <div>
+          <h3 class="subtitle">Education</h3>
+          <div class="timeline-item">
+            <h4>B.Tech in Information Technology</h4>
+            <p>Pranveer Singh Institute of Technology, Kanpur</p>
+            <span class="muted">2023 &ndash; 2027</span>
+          </div>
+          <h3 class="subtitle">Core Skills</h3>
+          <ul class="chips">
+            <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React.js</li>
+            <li>Node.js</li><li>Express.js</li><li>Firebase</li><li>Firestore</li>
+            <li>Bootstrap</li><li>Tailwind CSS</li><li>REST APIs</li><li>Git &amp; GitHub</li>
+            <li>Python</li><li>Java</li><li>C</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="hobbies" class="section" aria-labelledby="hobbies-title">
+      <div class="container">
+        <h2 id="hobbies-title" class="section-title center">Hobbies &amp; Interests</h2>
+        <p class="section-sub">What keeps me energised, creative and curious outside of coding.</p>
+        <ul class="hobbies">
+          <li class="hobby"><span class="hobby-icon" aria-hidden="true">&#127947;</span><h3>Gym</h3><p>Strength training and staying consistent, the same discipline I bring to my code.</p></li>
+          <li class="hobby"><span class="hobby-icon" aria-hidden="true">&#127911;</span><h3>Music</h3><p>Listening across genres; music fuels my focus and my creativity.</p></li>
+          <li class="hobby"><span class="hobby-icon" aria-hidden="true">&#127908;</span><h3>Singing</h3><p>Singing is my way to unwind and express myself.</p></li>
+          <li class="hobby"><span class="hobby-icon" aria-hidden="true">&#127859;</span><h3>Cooking</h3><p>Experimenting with recipes and flavours in the kitchen.</p></li>
+          <li class="hobby"><span class="hobby-icon" aria-hidden="true">&#127942;</span><h3>Sports</h3><p>Team sports build teamwork; my team won 1st place in the PSIT Tug of War.</p></li>
+          <li class="hobby"><span class="hobby-icon" aria-hidden="true">&#127963;</span><h3>Politics</h3><p>Following current affairs and public policy and how they shape society.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 2. PROJECTS & CERTIFICATIONS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title center">Projects</h2>
+        <p class="section-sub">Three projects, three domains: environment, fitness and social impact.</p>
+
+        <div class="filters" id="filters" role="group" aria-label="Filter projects by technology">
+          <button class="filter-btn active" type="button" data-filter="All">All</button>
+          <button class="filter-btn" type="button" data-filter="HTML/CSS">HTML/CSS</button>
+          <button class="filter-btn" type="button" data-filter="JavaScript">JavaScript</button>
+          <button class="filter-btn" type="button" data-filter="React">React</button>
+          <button class="filter-btn" type="button" data-filter="Node.js">Node.js</button>
+          <button class="filter-btn" type="button" data-filter="Firebase">Firebase</button>
+        </div>
+
+        <!-- Cards are generated by script.js from the projects array -->
+        <div class="cards" id="project-grid" aria-live="polite"></div>
+
+        <h2 id="certifications" class="section-title center cert-heading">Certifications</h2>
+        <p class="section-sub">Technical courses and achievements. Click any certificate to view it full size.</p>
+
+        <div class="certs">
+
+          <figure class="cert">
+            <a href="#cert-udemy"><img src="images/udemy.png" alt="Udemy certificate: The Complete Full-Stack Web Development Bootcamp" loading="lazy"></a>
+            <figcaption><strong>The Complete Full-Stack Web Development Bootcamp</strong><span>Udemy &middot; Aug 2025 &middot; 61.5 hours</span></figcaption>
+          </figure>
+
+          <figure class="cert">
+            <a href="#cert-internshala"><img src="images/internshala.png" alt="Internshala Trainings certificate: Web Development with AI" loading="lazy"></a>
+            <figcaption><strong>Web Development with AI</strong><span>Internshala Trainings &middot; Sep 2025 &middot; 8 weeks</span></figcaption>
+          </figure>
+
+          <figure class="cert">
+            <a href="#cert-wipro"><img src="images/wipro.png" alt="Wipro TalentNext certificate: Java Full Stack" loading="lazy"></a>
+            <figcaption><strong>Java Full Stack Development</strong><span>Wipro TalentNext &middot; Jul&ndash;Oct 2026</span></figcaption>
+          </figure>
+
+          <figure class="cert">
+            <a href="#cert-simplilearn"><img src="images/simplilearn.png" alt="Simplilearn SkillUP certificate: Introduction to Front End Development" loading="lazy"></a>
+            <figcaption><strong>Introduction to Front End Development</strong><span>Simplilearn SkillUP &middot; Dec 2024</span></figcaption>
+          </figure>
+
+          <figure class="cert">
+            <a href="#cert-infosys"><img src="images/infosys.png" alt="Infosys Springboard certificate: Fundamentals of Python Programming" loading="lazy"></a>
+            <figcaption><strong>Fundamentals of Python Programming</strong><span>Infosys Springboard &middot; Oct 2024</span></figcaption>
+          </figure>
+
+          <figure class="cert">
+            <a href="#cert-tugofwar"><img src="images/tugofwar.jpg" alt="PSIT Energy Club certificate of achievement: 1st position in Boys' Tug of War" loading="lazy"></a>
+            <figcaption><strong>Tug of War &ndash; 1st Position</strong><span>PSIT Energy Club &middot; May 2025</span></figcaption>
+          </figure>
+
+          <figure class="cert">
+            <a href="#cert-ai"><img src="images/ai-simplilearn.png" alt="Simplilearn SkillUP certificate: Introduction to Artificial Intelligence" loading="lazy"></a>
+            <figcaption><strong>Introduction to Artificial Intelligence</strong><span>Simplilearn SkillUP &middot; Aug 2024</span></figcaption>
+          </figure>
+
+          <figure class="cert">
+            <a href="#cert-c"><img src="images/c-infosys.png" alt="Infosys Springboard certificate: C Programming Course" loading="lazy"></a>
+            <figcaption><strong>C Programming Course</strong><span>Infosys Springboard &middot; May 2024</span></figcaption>
+          </figure>
+
+        </div>
+      </div>
+
+      <!-- Pure-CSS lightbox (uses :target) -->
+      <div class="lightbox" id="cert-udemy"><a class="close" href="#certifications" aria-label="Close">&times;</a><img src="images/udemy.png" alt="Udemy Full-Stack Web Development Bootcamp certificate"></div>
+      <div class="lightbox" id="cert-internshala"><a class="close" href="#certifications" aria-label="Close">&times;</a><img src="images/internshala.png" alt="Internshala Web Development with AI certificate"></div>
+      <div class="lightbox" id="cert-wipro"><a class="close" href="#certifications" aria-label="Close">&times;</a><img src="images/wipro.png" alt="Wipro TalentNext Java Full Stack certificate"></div>
+      <div class="lightbox" id="cert-simplilearn"><a class="close" href="#certifications" aria-label="Close">&times;</a><img src="images/simplilearn.png" alt="Simplilearn Front End Development certificate"></div>
+      <div class="lightbox" id="cert-infosys"><a class="close" href="#certifications" aria-label="Close">&times;</a><img src="images/infosys.png" alt="Infosys Python certificate"></div>
+      <div class="lightbox" id="cert-tugofwar"><a class="close" href="#certifications" aria-label="Close">&times;</a><img src="images/tugofwar.jpg" alt="Tug of War 1st position certificate"></div>
+      <div class="lightbox" id="cert-ai"><a class="close" href="#certifications" aria-label="Close">&times;</a><img src="images/ai-simplilearn.png" alt="Introduction to Artificial Intelligence certificate"></div>
+      <div class="lightbox" id="cert-c"><a class="close" href="#certifications" aria-label="Close">&times;</a><img src="images/c-infosys.png" alt="C Programming certificate"></div>
+    </section>
+
+    <!-- GITHUB REPOS (live from the GitHub API) -->
+    <section id="repos" class="section alt" aria-labelledby="repos-title">
+      <div class="container">
+        <h2 id="repos-title" class="section-title center">My GitHub Repos</h2>
+        <p class="section-sub">Live from the GitHub API, sorted by stars and most recent activity.</p>
+        <div class="repo-tools">
+          <label for="lang-filter">Language</label>
+          <select id="lang-filter" disabled><option value="All">All languages</option></select>
+        </div>
+        <p id="repo-status" class="repo-status" role="status" aria-live="polite">Loading...</p>
+        <div id="repo-grid" class="repo-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3. CONTACT & DEVELOPER -->
+    <section id="contact" class="section alt">
+      <div class="container">
+        <h2 class="section-title center">Contact &amp; Developer</h2>
+        <p class="section-sub">Open to internships and full-stack developer opportunities. Let's build something together.</p>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Get In Touch</h3>
+            <dl class="info">
+              <dt>Name</dt><dd>Kautilya Shukla</dd>
+              <dt>Email</dt><dd><a href="mailto:kautilyashukla05@gmail.com">kautilyashukla05@gmail.com</a></dd>
+              <dt>Location</dt><dd>Kanpur, Uttar Pradesh, India</dd>
+              <dt>GitHub</dt><dd><a href="https://github.com/kautilyaFSD15" target="_blank" rel="noopener noreferrer">github.com/kautilyaFSD15</a></dd>
+              <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/kautilyashukla15/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/kautilyashukla15/</a></dd>
+            </dl>
+            <a class="btn btn-primary" href="mailto:kautilyashukla05@gmail.com">Send an Email</a>
+          </div>
+
+          <div class="contact-card">
+            <h3>Developer Profile</h3>
+            <dl class="info">
+              <dt>Role</dt><dd>Full-Stack Developer (Aspiring)</dd>
+              <dt>Education</dt><dd>B.Tech IT, PSIT Kanpur (2023&ndash;2027)</dd>
+              <dt>Focus</dt><dd>React, Node.js, Firebase, REST APIs</dd>
+              <dt>Leadership</dt><dd>Secretary, PSIT Energy Club</dd>
+              <dt>Looking for</dt><dd>Internships &amp; entry-level roles</dd>
+              <dt>Availability</dt><dd>Open to opportunities</dd>
+            </dl>
+            <a class="btn btn-ghost" href="https://github.com/kautilyaFSD15" target="_blank" rel="noopener noreferrer">Visit GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Kautilya Shukla. Designed &amp; built with HTML ,CSS and Javascript.</p>
+      <a href="#about">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
